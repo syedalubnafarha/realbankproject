@@ -1,0 +1,16 @@
+[
+     {
+          "firstname": "S",
+          "lastname": "L",
+          "address": "India",
+          "city": "Hyderabad",
+          "state": "TG",
+          "zipCode": "12345",
+          "phoneNumber": "1234567890",
+          "ssn": "ss1234567890",
+          "username": "sl123",
+          "password": "Testers",
+          "confirmPassword": "Testers"
+     }
+     
+]

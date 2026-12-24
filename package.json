@@ -1,0 +1,17 @@
+{
+  "name": "realproject",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts" : {
+	"sanity": "npx playwright test --grep @sanity --project=chrome",
+	"regression": "npx playwright test --grep @regression --project=chrome"
+},
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "allure-playwright": "^3.16.0"
+  }
+}
